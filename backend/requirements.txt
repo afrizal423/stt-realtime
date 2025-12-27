@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+torchaudio
+soundfile
+requests
+pymongo
+python-multipart
+aiofiles
